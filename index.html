@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080914">
+  <meta name="description" content="A little interactive New Year experience, made with love by Priyanshu.">
+  <title>A Little New Year Magic ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <div class="grain"></div>
+
+  <main class="shell">
+    <header class="nav">
+      <a class="logo" href="#" aria-label="Home"><span>✳</span> LITTLE MOMENTS</a>
+      <div class="nav-right"><span class="live-dot"></span> MADE TO BE SHARED <span class="nav-year">/ 2027</span></div>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow"><span></span> A NOTE FROM THE HEART <span></span></div>
+      <div class="hero-year-wrap">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-year">2027</div>
+        <span class="float-star star-1">✦</span><span class="float-star star-2">✧</span>
+        <span class="float-star star-3">✦</span><span class="float-star star-4">✧</span>
+      </div>
+      <h1>Here's to <em>new beginnings.</em></h1>
+      <p class="subhead">A fresh page. A thousand possibilities. And a little wish, just for you.</p>
+
+      <div class="envelope-wrap" id="envelope-wrap">
+        <button class="envelope" id="envelope" type="button" aria-label="Open your New Year letter">
+          <span class="env-back"></span><span class="env-paper"><span class="paper-line">A LITTLE NOTE FOR YOU</span><span class="paper-heart">♡</span></span>
+          <span class="env-front"></span><span class="env-flap"></span><span class="seal">✦</span>
+        </button>
+        <p class="envelope-hint" id="envelope-hint">TAP THE ENVELOPE TO OPEN YOUR WISH <span>↗</span></p>
+      </div>
+
+      <div class="letter" id="letter" aria-live="polite">
+        <div class="letter-top"><span>✧</span> DEAR YOU <span>✧</span></div>
+        <p class="letter-text">May 2027 bring you the kind of happiness that feels like home, the courage to chase what matters, and people who make the ordinary days special. May your efforts find their way to success, your heart find peace, and your life surprise you in the best possible ways.</p>
+        <div class="letter-sign">Wishing you the best, <b>Priyanshu</b> <span>♡</span></div>
+      </div>
+
+      <div class="action-row">
+        <button class="btn btn-gold" id="spark-btn" type="button"><span>✦</span> Make it sparkle</button>
+        <button class="btn btn-glass" id="share-btn" type="button"><span>↗</span> Share the love</button>
+      </div>
+      <p class="share-status" id="share-status" aria-live="polite">Good wishes are better when they travel.</p>
+    </section>
+
+    <section class="play-section">
+      <div class="section-heading">
+        <span class="mini-label">A TINY BIT OF FUN</span>
+        <h2>Pick your <em>2027 energy.</em></h2>
+        <p>Choose the vibe you want to carry into the new year.</p>
+      </div>
+      <div class="vibe-grid">
+        <button class="vibe-card" data-vibe="success" type="button"><span class="vibe-icon">🚀</span><b>Big dreams</b><small>Make it happen.</small></button>
+        <button class="vibe-card" data-vibe="peace" type="button"><span class="vibe-icon">🌿</span><b>Inner peace</b><small>Less noise, more life.</small></button>
+        <button class="vibe-card" data-vibe="adventure" type="button"><span class="vibe-icon">🌍</span><b>New adventures</b><small>Say yes to life.</small></button>
+        <button class="vibe-card" data-vibe="joy" type="button"><span class="vibe-icon">🥂</span><b>More laughter</b><small>Collect happy moments.</small></button>
+      </div>
+      <div class="vibe-result" id="vibe-result" aria-live="polite"><span>✧</span> Your 2027 story starts with one little choice.</div>
+    </section>
+
+    <section class="wish-section">
+      <div class="wish-panel">
+        <div class="wish-copy">
+          <span class="mini-label">YOUR LITTLE REMINDER</span>
+          <h2>Good things are<br><em>on their way.</em></h2>
+          <p>Whatever this year holds, I hope it gives you more reasons to smile, more moments to remember, and more strength than you ever knew you had.</p>
+          <button class="text-btn" id="random-wish" type="button">Give me another wish <span>↗</span></button>
+        </div>
+        <div class="wish-orb" aria-hidden="true"><div class="orb-ring"></div><div class="orb-core">2027<span>✦</span></div><i class="orb-spark s-a">✧</i><i class="orb-spark s-b">✦</i><i class="orb-spark s-c">✧</i></div>
+      </div>
+      <p class="random-message" id="random-message">“May the little things become your biggest reasons to be happy.”</p>
+    </section>
+
+    <footer>
+      <div class="footer-mark">✳</div>
+      <p>Made with good thoughts & a little bit of code.</p>
+      <div class="footer-sign">A LITTLE NEW YEAR MAGIC <span>•</span> BY PRIYANSHU MITTAL</div>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
